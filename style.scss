@@ -1,0 +1,17 @@
+// Variables
+$background-color: #2c3e50;
+$font-color: #ecf0f1;
+$primary-color: #e74c3c;
+$padding: 10px;
+
+//Estilos de ejemplo
+body{
+    background-color: $background-color;
+    color: $font-color;
+    padding: $padding;
+
+    h1{
+        color: $primary-color;
+        font-size: 2rem;
+    }
+}
